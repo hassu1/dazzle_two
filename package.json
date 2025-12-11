@@ -11,7 +11,7 @@
   "dependencies": {
     "aos": "^2.3.4",
     "flatpickr": "^4.6.13",
-    "next": "15.4.5",
+    "next": "15.4.8",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "swiper": "^11.2.10"
